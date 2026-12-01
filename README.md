@@ -86,4 +86,4 @@ Agent-optimized Google Workspace CLI integration for design & research teams.
 
 ---
 
-Last updated: November 30, 2026 at 05:19 UTC
+Last updated: December 01, 2026 at 13:14 UTC
